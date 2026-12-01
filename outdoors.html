@@ -46,9 +46,10 @@
     h2{font-size:clamp(34px,4.5vw,52px);margin:0;color:var(--cream)}
     .section-head p{max-width:560px;color:var(--muted);margin:0;font-family:Arial,Helvetica,sans-serif}
     .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-    .card{background:#18372a;border:1px solid var(--line);border-radius:14px;padding:24px;min-height:210px;display:flex;flex-direction:column;justify-content:end}
-    .card h3{margin:0 0 8px;color:var(--cream);font-size:26px}
-    .card p{margin:0;color:#ddd0b8;font-family:Arial,Helvetica,sans-serif;font-size:15px}
+    .card{overflow:hidden;background:#18372a;border:1px solid var(--line);border-radius:14px;padding:0 0 20px;display:flex;flex-direction:column}
+    .category-photo{width:100%;height:auto;aspect-ratio:768/422;object-fit:cover}
+    .card h3{margin:14px 18px 5px;color:var(--cream);font-size:26px}
+    .card p{margin:0 18px;color:#ddd0b8;font-family:Arial,Helvetica,sans-serif;font-size:15px}
     .feature{background:#132d22;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
     .panel{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#1d4433,#10271e);padding:32px}
@@ -108,10 +109,10 @@
         <p>This page is set up as its own department, with a separate look and feel from the Auto &amp; Motorsports side of the business.</p>
       </div>
       <div class="cards">
-        <div class="card"><h3>Hunting</h3><p>Field gear, optics-related accessories, apparel, and seasonal hunting essentials.</p></div>
-        <div class="card"><h3>Firearms</h3><p>Firearms and related products offered through the store in accordance with applicable federal, state, and local requirements.</p></div>
-        <div class="card"><h3>Outdoor Gear</h3><p>Utility equipment, land-management supplies, packs, tools, and general outdoor merchandise.</p></div>
-        <div class="card"><h3>Apparel</h3><p>Caps, shirts, outerwear, branded merchandise, and practical outdoor clothing.</p></div>
+        <div class="card"><img class="category-photo" src="assets/hunting-tile.webp" width="768" height="422" loading="lazy" alt=""><h3>Hunting</h3><p>Field gear, optics-related accessories, apparel, and seasonal hunting essentials.</p></div>
+        <div class="card"><img class="category-photo" src="assets/firearms-tile.webp" width="768" height="422" loading="lazy" alt=""><h3>Firearms</h3><p>Firearms and related products offered through the store in accordance with applicable federal, state, and local requirements.</p></div>
+        <div class="card"><img class="category-photo" src="assets/outdoor-gear-tile.webp" width="768" height="422" loading="lazy" alt=""><h3>Outdoor Gear</h3><p>Utility equipment, land-management supplies, packs, tools, and general outdoor merchandise.</p></div>
+        <div class="card"><img class="category-photo" src="assets/apparel-tile.webp" width="768" height="422" loading="lazy" alt=""><h3>Apparel</h3><p>Caps, shirts, outerwear, branded merchandise, and practical outdoor clothing.</p></div>
       </div>
     </div>
   </section>
